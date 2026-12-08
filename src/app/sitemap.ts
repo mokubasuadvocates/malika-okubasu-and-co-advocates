@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { practiceAreas } from "@/constants/practiceAreas";
 import { SITE_URL } from "@/constants/seo";
 import { blogPosts } from "@/data/blogs";
+import { careerPositions } from "@/data/careers";
 
 const teamProfiles = [
   "brenton-okubasu",
@@ -38,6 +39,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/publications`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/careers`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.8,
@@ -85,10 +92,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  const careerPages: MetadataRoute.Sitemap = careerPositions.map((role) => ({
+    url: `${SITE_URL}/careers/${role.slug}`,
+    lastModified: new Date(role.datePosted),
+    changeFrequency: "weekly",
+    priority: 0.7,
+  }));
+
   return [
     ...mainPages,
     ...practiceAreaPages,
     ...teamProfilePages,
     ...publicationPages,
+    ...careerPages,
   ];
 }

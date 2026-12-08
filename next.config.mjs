@@ -98,6 +98,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/jobs",
+        destination: "/careers",
+        permanent: true,
+      },
+      {
         source: "/publications/1",
         destination: "/publications",
         permanent: true,

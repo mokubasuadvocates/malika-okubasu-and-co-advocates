@@ -11,6 +11,7 @@ export function Footer() {
     { label: "Practice Areas", path: "/practice-areas" },
     { label: "Our Team", path: "/our-team" },
     { label: "Publications", path: "/publications" },
+    { label: "Careers", path: "/careers" },
     { label: "Get In Touch", path: "/contact" },
   ];
 

@@ -24,6 +24,7 @@ const mainLinks = [
   { label: "About Us", path: "/about-us" },
   { label: "Our Team", path: "/our-team" },
   { label: "Publications", path: "/publications" },
+  { label: "Careers", path: "/careers" },
 ];
 
 const practiceLinks = practiceAreas.map((area) => ({

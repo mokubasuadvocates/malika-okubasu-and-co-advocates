@@ -13,6 +13,7 @@ const navLinks = [
   { label: "About Us", path: "/about-us" },
   { label: "Our Team", path: "/our-team" },
   { label: "Publications", path: "/publications" },
+  { label: "Careers", path: "/careers" },
 ];
 
 const practiceLinks = practiceAreas.map((area) => ({
@@ -221,7 +222,7 @@ export function DesktopHeader() {
 
           <nav
             aria-label="Primary navigation"
-            className="flex flex-1 items-center justify-end gap-7"
+            className="flex flex-1 items-center justify-end gap-5 xl:gap-7 whitespace-nowrap"
           >
             <Link
               href="/"
@@ -321,7 +322,7 @@ export function DesktopHeader() {
 
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center rounded-lg bg-navy px-5 py-3 text-sm font-bold text-white shadow-[0_10px_24px_rgba(0,62,99,0.18)] transition-all duration-200 motion-safe:hover:-translate-y-0.5 hover:bg-gold-text hover:text-white"
+            className="inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-lg bg-navy px-5 py-3 text-sm font-bold text-white shadow-[0_10px_24px_rgba(0,62,99,0.18)] transition-all duration-200 motion-safe:hover:-translate-y-0.5 hover:bg-gold-text hover:text-white"
           >
             Get In Touch
           </Link>
