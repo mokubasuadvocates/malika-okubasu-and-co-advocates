@@ -32,6 +32,324 @@ export type BlogPost = {
 // featured image under /public/images/blogs. Keep slugs stable once published.
 export const blogPosts: BlogPost[] = [
   {
+    title:
+      "When Generosity Meets Indolence: Supreme Court Clarifies the Fate of Incomplete Land Donations in Kakuzi PLC v Makuyu Club [2026] KESC 69 (KLR)",
+    slug: "incomplete-land-donations-adverse-possession-kakuzi-plc-v-makuyu-club",
+    date: "December 8, 2026",
+    datePublished: "2026-12-08T07:45:00Z",
+    dateModified: "2026-12-08T07:45:00Z",
+    category: "Real Estate, Banking and Finance",
+    practiceArea: "Real Estate, Banking and Finance",
+    practiceAreas: [
+      "Real Estate, Banking and Finance",
+      "Dispute Resolution",
+    ],
+    tags: [
+      "Adverse Possession",
+      "Real Estate and Property Law",
+      "Incomplete Land Donations",
+      "Limitation of Actions Act",
+      "Supreme Court of Kenya",
+      "Property Due Diligence",
+      "Kenya Law",
+    ],
+    image: "/images/blogs/kakuzi-plc-v-makuyu-club-adverse-possession.jpg",
+    imageAlt:
+      "Land title deed, cadastral survey map, and brass scales of justice on an advocate's desk overlooking a Kenyan golf course, illustrating Kakuzi PLC v Makuyu Club",
+    excerpt:
+      "In Kakuzi PLC v Makuyu Club [2026] KESC 69 (KLR), the Supreme Court of Kenya clarified that while an incomplete land donation initially legitimises occupation, it lapses automatically upon a subsequent change of ownership—allowing time for adverse possession to run against a new registered proprietor who passively tolerates continued occupation.",
+    authorSlug: "oduor-khamati",
+    readTime: "8 min read",
+    seoTitle:
+      "Incomplete Land Donations & Adverse Possession: Kakuzi PLC v Makuyu Club | Malika Okubasu & Company Advocates",
+    seoDescription:
+      "Supreme Court of Kenya analysis of Kakuzi PLC v Makuyu Club [2026] KESC 69 (KLR): why incomplete land donations lapse upon a change of ownership and passive tolerance fails to stop adverse possession.",
+    content: [
+      {
+        type: "heading",
+        level: 2,
+        text: "A. INTRODUCTION",
+      },
+      {
+        type: "paragraph",
+        text: "In a landmark decision delivered on 23rd October 2026, the Supreme Court of Kenya clarified an important question in Kenyan property jurisprudence concerning the operation of adverse possession where an occupier initially enters land through an informal gift or donation, and the property subsequently changes ownership. In dismissing an appeal by Kakuzi PLC [1], the apex court drew an important distinction between permissive occupation arising from an incomplete donation and the rights of a subsequent registered proprietor.",
+      },
+      {
+        type: "paragraph",
+        text: "The Court held that where land is donated but the gift is never perfected through formal transfer and registration, the donation does not confer ownership upon the recipient. Although the donation initially legitimises the recipient's occupation, it lapses upon a subsequent change of ownership. From that point, continued occupation may become adverse to the interests of the new proprietor, subject to the statutory requirements governing adverse possession.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "B. THE HISTORICAL CONTEXT AND FACTUAL MATRIX",
+      },
+      {
+        type: "paragraph",
+        text: "The dispute revolved around approximately 70 acres carved out of a property measuring over 12,000 acres, known as L.R. No. 11674 (I.R. 20386/2). According to Makuyu Club, it was established in 1934 by white settlers who donated the disputed portion of land for use as a golf course. Over the decades, the club developed the property by landscaping the grounds, constructing greens and tee boxes, erecting a clubhouse and sinking a 300-metre borehole, among other developments.",
+      },
+      {
+        type: "paragraph",
+        text: "Ownership of the parent property subsequently changed. In 1966, Sisal Limited received a grant over the property for a term of 941 years and two months, commencing on 1st June 1966. The property was subsequently transferred to Kakuzi Fibrelands Limited, with the transfer registered on 8th December 1967. On 29th July 1971, Kakuzi Fibrelands Limited registered a change of name to Kakuzi Limited.",
+      },
+      {
+        type: "paragraph",
+        text: "Despite acquiring registration of the parent property, Kakuzi did not take effective steps to recover possession of the portion occupied by the club. The club continued operating its golf course, maintaining its facilities and exercising possession over the disputed land.",
+      },
+      {
+        type: "paragraph",
+        text: "Kakuzi, on its part, maintained that the club's occupation was permissive and that it had consistently supported the facility through the provision of equipment, payment of staff wages and financial assistance towards maintenance. These forms of support were progressively withdrawn between 1996 and 1999.",
+      },
+      {
+        type: "paragraph",
+        text: "Kakuzi also contended that it continued utilising portions of the disputed property for its agricultural and forestry activities, including grazing livestock, harvesting hay and transporting products. It further maintained that the parties had attempted to formalise the club's occupation through a lease arrangement.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "C. THE BATTLE THROUGH THE SUPERIOR COURTS",
+      },
+      {
+        type: "paragraph",
+        text: "Makuyu Club instituted ELC Case No. 115 of 2017, seeking a declaration that Kakuzi's title to the disputed 70 acres had been extinguished through adverse possession under Section 38 of the Limitation of Actions Act.",
+      },
+      {
+        type: "paragraph",
+        text: "Kakuzi opposed the claim, arguing that the club's initial entry was by way of donation and therefore permissive. It further maintained that its continued support of the club, agricultural activities and attempts to formalise the occupation demonstrated that it had not abandoned its proprietary interests.",
+      },
+      {
+        type: "paragraph",
+        text: "In its judgment delivered on 18th October 2019, the Environment and Land Court (Angote J.) found that the club had established continuous, open and exclusive possession of the disputed property for a period exceeding twelve years.",
+      },
+      {
+        type: "paragraph",
+        text: "The court observed that although the club had received support from Kakuzi, such assistance amounted to donations rather than effective assertions of ownership or control. It consequently held that Kakuzi's title to the disputed portion had been extinguished through adverse possession. Dissatisfied with the decision, Kakuzi appealed to the Court of Appeal.",
+      },
+      {
+        type: "paragraph",
+        text: "In its judgment delivered on 8th November 2024, the Court of Appeal (Gatembu, Lesiit and Ngenye-Macharia JJ.A.) upheld the ELC's decision. The appellate court found that the club had remained in open, peaceful and exclusive possession of the disputed land since 1934.",
+      },
+      {
+        type: "paragraph",
+        text: "Importantly, the Court of Appeal reasoned that even if time only began running in 1967, when Kakuzi acquired the property, the club had remained in continuous possession for approximately 35 years before Kakuzi attempted to formalise the occupation.",
+      },
+      {
+        type: "paragraph",
+        text: "The appellate court further held that an assertion of ownership must be accompanied by unequivocal acts capable of interrupting adverse possession. Mere notices and correspondence were insufficient.",
+      },
+      {
+        type: "paragraph",
+        text: "Kakuzi subsequently obtained certification from the Court of Appeal on 4th July 2025, allowing it to appeal to the Supreme Court on matters of general public importance under Article 163(4)(b) of the Constitution.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "D. THE SUPREME COURT'S LEGAL REASONING",
+      },
+      {
+        type: "paragraph",
+        text: "The Supreme Court, sitting as a five-judge bench, identified two principal issues for determination:",
+      },
+      {
+        type: "list",
+        items: [
+          "Whether a claim for adverse possession can succeed where initial occupation was by consent or donation without a formal transfer, particularly where there is a subsequent change of ownership.",
+          "Whether the consent or affirmation of the existence of a donee by a subsequent owner, in the absence of an adverse incident, can give rise to the running of time for adverse possession.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "1. An Incomplete Donation Lapses Upon a Change of Ownership",
+      },
+      {
+        type: "paragraph",
+        text: "The Supreme Court reaffirmed the foundational principle that permissive occupation cannot ordinarily form the basis of a claim for adverse possession. Under Section 7 of the Limitation of Actions Act, an action to recover land cannot be brought after the expiry of twelve years from the date on which the right of action accrued.",
+      },
+      {
+        type: "paragraph",
+        text: "The Court emphasised that to succeed in a claim for adverse possession, an applicant must demonstrate open occupation without force, secrecy, licence or permission of the landowner, accompanied by the intention to possess the land to the exclusion of others, including the registered proprietor.",
+      },
+      {
+        type: "paragraph",
+        text: "In this regard, the Court relied on the principles established in Wambugu v Njuguna [1983] KLR 172 [2], where it was held that occupation can only be either permissive or adverse; the two concepts cannot coexist. Applying this principle to donations, the Court held that a donee initially acquires permission to enter and remain on the donated property because a donation inherently imports the concept of consensual occupation.",
+      },
+      {
+        type: "paragraph",
+        text: "However, the Court made an important distinction between permission to occupy land and the legal transfer of ownership. At paragraph 37, the Court observed that a donation ought to be transferred and registered in favour of the donee. In the absence of such registration, the donation remains incomplete. Although it may permit occupation, it does not confer ownership or create a legally enforceable interest binding upon a successor in title.",
+      },
+      {
+        type: "paragraph",
+        text: "Consequently, where ownership subsequently changes hands, an incomplete donation lapses automatically, and time begins running for purposes of adverse possession against the new proprietor.",
+      },
+      {
+        type: "paragraph",
+        text: "The Court drew support from Malcom Bell v Daniel Toroitich Arap Moi & Another [2012] KECA 99 (KLR) [3], which addressed the legal consequences of an incomplete gift and the inability of a court to perfect an uncompleted donation.",
+      },
+      {
+        type: "paragraph",
+        text: "The Supreme Court therefore clarified that an occupier's initially permissive occupation does not permanently prevent the acquisition of land through adverse possession. A subsequent change of ownership may fundamentally alter the legal character of that occupation.",
+      },
+      {
+        type: "paragraph",
+        text: "Importantly, the Court qualified this position by observing that where the subsequent proprietor asserts ownership rights upon acquiring the property, time for purposes of adverse possession would not begin running.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "2. Passive Tolerance Does Not Stop the Clock",
+      },
+      {
+        type: "paragraph",
+        text: "Kakuzi argued that the club's occupation was known to it and that its continued support of the golf course demonstrated that the occupation was not adverse to its proprietary interests.",
+      },
+      {
+        type: "paragraph",
+        text: "The Supreme Court rejected the argument that mere knowledge, recognition or passive tolerance of an occupier is sufficient to prevent time from running.",
+      },
+      {
+        type: "paragraph",
+        text: "The Court explained that consent to occupy land may be oral or written. It may also arise through an implied or written licence or a valid tenancy agreement. However, once permission is terminated, continued occupation without the owner's consent may become adverse if the owner fails to take effective steps to recover possession within twelve years.",
+      },
+      {
+        type: "paragraph",
+        text: "In paragraph 43, the Court reaffirmed that time ceases to run under the Limitation of Actions Act when the owner asserts their right or when that right is admitted by the adverse possessor.",
+      },
+      {
+        type: "paragraph",
+        text: "An effective assertion of ownership requires more than correspondence or verbal objections. It must be accompanied by unequivocal acts capable of interrupting the occupier's possession.",
+      },
+      {
+        type: "paragraph",
+        text: "The Court identified examples including:",
+      },
+      {
+        type: "list",
+        items: [
+          "Physical re-entry into the property.",
+          "Actual dispossession of the adverse possessor.",
+          "Institution of legal proceedings to recover the land.",
+          "Acknowledgment of the owner's title by the occupier.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The Court agreed with the Court of Appeal that mere notices or correspondence do not, without more, constitute effective interruption of adverse possession. The implication is that a registered proprietor cannot preserve ownership indefinitely through passive recognition of an occupier's presence or informal expressions of proprietary interest.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "3. Indolence Defeats Registered Title",
+      },
+      {
+        type: "paragraph",
+        text: "Applying these principles to the dispute, the Supreme Court found that Makuyu Club had been in occupation of the disputed property since 1934. However, because the initial donation had never been perfected through formal transfer and registration, the Court held that the donation lapsed when Kakuzi acquired ownership of the property in 1967.",
+      },
+      {
+        type: "paragraph",
+        text: "The Court consequently determined that time began running in favour of the club in 1967, when Kakuzi acquired the property. The club thereafter remained in continuous, uninterrupted and exclusive possession of the disputed land.",
+      },
+      {
+        type: "paragraph",
+        text: "The Supreme Court found that Kakuzi had failed to take clear and unequivocal steps capable of interrupting the club's possession within the prescribed twelve-year period. The Court particularly considered Kakuzi's attempt to formalise the occupation through a lease arrangement in May 2002. By that time, the statutory limitation period had already expired.",
+      },
+      {
+        type: "paragraph",
+        text: "The Court therefore concluded that Kakuzi's belated attempt to assert its proprietary interests could not revive a title that had already been extinguished by operation of law. Accordingly, the Supreme Court found no reason to disturb the Court of Appeal's judgment and dismissed Kakuzi's appeal with costs.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "E. PRACTICAL TAKEAWAYS FOR PROPERTY OWNERS AND PURCHASERS",
+      },
+      {
+        type: "paragraph",
+        text: "The Supreme Court's decision carries important lessons for landowners, prospective purchasers and institutions occupying land under informal arrangements:",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "1. Conduct Thorough Physical Due Diligence",
+      },
+      {
+        type: "paragraph",
+        text: "Prospective purchasers should not rely exclusively on official title searches when acquiring land. Physical inspections are equally important in identifying third-party occupiers, informal licensees, tenants and persons claiming rights through historical donations or other arrangements. The existence of an informal occupier may have significant consequences for the purchaser's ability to recover possession and protect the title.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "2. Regularise Existing Occupation Arrangements",
+      },
+      {
+        type: "paragraph",
+        text: "A purchaser acquiring land with existing occupants should establish the legal basis of their occupation immediately. Where continued occupation is permitted, the parties should document the arrangement through an appropriate lease or licence, clearly defining its terms, duration and conditions. This reduces uncertainty concerning whether the occupation is permissive or adverse.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "3. Perfect Land Donations Promptly",
+      },
+      {
+        type: "paragraph",
+        text: "Individuals and institutions receiving land through donations should ensure that the transaction is completed through the appropriate legal and registration processes.",
+      },
+      {
+        type: "paragraph",
+        text: "An informal promise or historical understanding may permit occupation without conferring ownership. Failure to perfect the donation may expose the recipient to the risk of losing the property following a subsequent transfer to another proprietor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "4. Act Decisively Within the Twelve-Year Limitation Period",
+      },
+      {
+        type: "paragraph",
+        text: "Registered proprietors should not assume that correspondence, verbal objections or informal assistance to occupants will preserve their proprietary rights indefinitely. Where an occupier's possession has become adverse, the proprietor must take effective legal or physical steps to assert ownership before the expiry of the statutory limitation period. The failure to do so may result in the extinguishment of the registered owner's title under the Limitation of Actions Act.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "F. CONCLUSION",
+      },
+      {
+        type: "paragraph",
+        text: "The Supreme Court's decision in Kakuzi PLC v Makuyu Club reinforces the principle that registered ownership, although legally protected, is not immune from the consequences of prolonged inaction.",
+      },
+      {
+        type: "paragraph",
+        text: "The judgment draws an important distinction between the right to occupy land through an incomplete donation and the right to own that land. While an initial donation may legitimise occupation, it does not create an indefeasible proprietary interest capable of binding subsequent purchasers where the gift was never perfected.",
+      },
+      {
+        type: "paragraph",
+        text: "More importantly, the decision sends a clear message to landowners: knowledge of occupation, passive tolerance and informal expressions of ownership are not substitutes for effective action.",
+      },
+      {
+        type: "paragraph",
+        text: "Ultimately, the law protects possession where the registered proprietor fails to assert their rights within the statutory period. In the context of adverse possession, a title deed alone may not be sufficient to preserve ownership where the law has otherwise extinguished the right to recover the land.",
+      },
+      {
+        type: "paragraph",
+        text: "Malika Okubasu and Company Advocates (MOA) delivers tailored, commercially grounded legal counsel to help landowners, investors, and corporate entities safeguard their property rights, mitigate occupancy risks, and resolve complex real estate disputes.",
+      },
+    ],
+    references: [
+      {
+        id: 1,
+        title:
+          "Kakuzi PLC v Makuyu Club [2026] KESC 69 (KLR) (23 October 2026) (Judgment)",
+        url: "https://kenyalaw.org/akn/ke/judgment/kesc/2026/69/eng@2026-10-23",
+      },
+      {
+        id: 2,
+        title: "Wambugu v Njuguna [1983] KLR 172",
+      },
+      {
+        id: 3,
+        title:
+          "Malcom Bell v Daniel Toroitich Arap Moi & Another [2012] KECA 99 (KLR)",
+      },
+    ],
+  },
+  {
     title: "Navigating Kenya’s Trust Administration Act, 2026",
     slug: "navigating-kenyas-trust-administration-act-2026",
     date: "November 23, 2026",
