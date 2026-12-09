@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -13,24 +13,69 @@ import {
   CAREERS_CC_EMAIL,
   CAREERS_TO_EMAIL,
   buildMailtoApplicationUrl,
-  careerPositions,
   getCareerPosition,
+  getOpenCareerPositions,
+  isCareerPositionOpen,
   resolveApplicationSubject,
+  type CareerPosition,
 } from "@/data/careers";
 
 export function CareerDetail({ slug }: { slug?: string }) {
   const position = slug ? getCareerPosition(slug) : undefined;
   const [applicantName, setApplicantName] = useState("");
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
+  const [isExpiredClient, setIsExpiredClient] = useState(false);
+  const [otherPositions, setOtherPositions] = useState<CareerPosition[]>(() =>
+    getOpenCareerPositions().filter((item) => item.slug !== slug)
+  );
   const recommendation = useRecommendedEmailClient();
+
+  useEffect(() => {
+    if (!position) return;
+
+    const checkExpiry = () => {
+      setIsExpiredClient(!isCareerPositionOpen(position));
+      setOtherPositions(
+        getOpenCareerPositions().filter((item) => item.slug !== position.slug)
+      );
+    };
+
+    checkExpiry();
+    const interval = window.setInterval(checkExpiry, 60_000);
+    return () => {
+      window.clearInterval(interval);
+    };
+  }, [position]);
 
   if (!position) {
     notFound();
   }
 
-  const otherPositions = careerPositions.filter(
-    (item) => item.slug !== position.slug
-  );
+  if (isExpiredClient) {
+    return (
+      <div className="bg-[#f4f6f8] min-h-[70vh] py-10 lg:py-16">
+        <div className="max-w-[720px] mx-auto px-5 sm:px-6">
+          <div className="rounded-lg border border-brand-border bg-white p-8 sm:p-10">
+            <h1 className="text-2xl font-bold text-heading mb-2">
+              Applications closed
+            </h1>
+            <p className="text-sm sm:text-base text-body leading-relaxed mb-6">
+              Applications for <strong>{position.title}</strong> closed on{" "}
+              <strong>{position.deadlineDisplay}</strong> and this position is
+              no longer accepting submissions.
+            </p>
+            <Link
+              href="/careers"
+              className="inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-gold-text"
+            >
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+              <span>View current openings</span>
+            </Link>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   const resolvedSubject = resolveApplicationSubject(position, applicantName);
   const mailtoHref = buildMailtoApplicationUrl(position, applicantName);

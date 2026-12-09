@@ -13,11 +13,15 @@ import {
 import {
   CAREERS_CC_EMAIL,
   CAREERS_TO_EMAIL,
-  careerPositions,
+  getOpenCareerPositions,
 } from "@/data/careers";
 
+// Revalidate every 15 minutes so expired roles drop from server HTML and
+// JobPosting structured data automatically after validThrough passes.
+export const revalidate = 900;
+
 const description =
-  "Explore legal career opportunities at Malika Okubasu & Company Advocates in Nairobi, Kenya, including Senior Legal Associate (Litigation & Dispute Resolution), Pupillage, and Legal Internship openings.";
+  "Explore legal career opportunities at Malika Okubasu & Company Advocates in Nairobi, Kenya, including advocate, pupillage, and legal internship openings.";
 const url = absoluteUrl("/careers");
 
 export const metadata: Metadata = {
@@ -48,7 +52,9 @@ export const metadata: Metadata = {
 };
 
 export default function CareersPage() {
-  const jobPostingsSchema = careerPositions.map((position) => ({
+  const openPositions = getOpenCareerPositions();
+
+  const jobPostingsSchema = openPositions.map((position) => ({
     "@context": "https://schema.org",
     "@type": "JobPosting",
     "@id": `${absoluteUrl(`/careers/${position.slug}`)}#jobposting`,
@@ -123,7 +129,7 @@ export default function CareersPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Careers />
+      <Careers initialPositions={openPositions} />
     </>
   );
 }

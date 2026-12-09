@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { CareerDetail } from "@/components/views/CareerDetail";
 import {
@@ -12,9 +13,13 @@ import {
 import {
   CAREERS_CC_EMAIL,
   CAREERS_TO_EMAIL,
-  careerPositions,
-  getCareerPosition,
+  getOpenCareerPosition,
+  getOpenCareerPositions,
 } from "@/data/careers";
+
+// Revalidate every 15 minutes so individual role pages automatically return 404
+// once their validThrough deadline (2026-12-31T23:59:59+03:00) has passed.
+export const revalidate = 900;
 
 type PageProps = {
   params: {
@@ -23,17 +28,21 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  return careerPositions.map((position) => ({
+  return getOpenCareerPositions().map((position) => ({
     slug: position.slug,
   }));
 }
 
 export function generateMetadata({ params }: PageProps): Metadata {
-  const position = getCareerPosition(params.slug);
+  const position = getOpenCareerPosition(params.slug);
 
   if (!position) {
     return {
-      title: "Career Opportunity Not Found",
+      title: "Career Opportunity Closed",
+      robots: {
+        index: false,
+        follow: false,
+      },
     };
   }
 
@@ -73,10 +82,10 @@ export function generateMetadata({ params }: PageProps): Metadata {
 }
 
 export default function CareerDetailPage({ params }: PageProps) {
-  const position = getCareerPosition(params.slug);
+  const position = getOpenCareerPosition(params.slug);
 
   if (!position) {
-    return <CareerDetail slug={params.slug} />;
+    notFound();
   }
 
   const roleUrl = absoluteUrl(`/careers/${position.slug}`);

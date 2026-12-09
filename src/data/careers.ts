@@ -161,8 +161,38 @@ export const careerPositions: CareerPosition[] = [
   },
 ];
 
+export function isCareerPositionOpen(
+  position: CareerPosition,
+  now: Date = new Date()
+): boolean {
+  const expiryTimestamp = Date.parse(position.validThrough);
+  if (Number.isNaN(expiryTimestamp)) {
+    return true;
+  }
+  return now.getTime() <= expiryTimestamp;
+}
+
+export function getOpenCareerPositions(
+  now: Date = new Date()
+): CareerPosition[] {
+  return careerPositions.filter((position) =>
+    isCareerPositionOpen(position, now)
+  );
+}
+
 export function getCareerPosition(slug: string): CareerPosition | undefined {
   return careerPositions.find((position) => position.slug === slug);
+}
+
+export function getOpenCareerPosition(
+  slug: string,
+  now: Date = new Date()
+): CareerPosition | undefined {
+  const position = getCareerPosition(slug);
+  if (!position || !isCareerPositionOpen(position, now)) {
+    return undefined;
+  }
+  return position;
 }
 
 export function resolveApplicationSubject(

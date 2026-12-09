@@ -2,7 +2,9 @@ import { MetadataRoute } from "next";
 import { practiceAreas } from "@/constants/practiceAreas";
 import { SITE_URL } from "@/constants/seo";
 import { blogPosts } from "@/data/blogs";
-import { careerPositions } from "@/data/careers";
+import { getOpenCareerPositions } from "@/data/careers";
+
+export const revalidate = 3600;
 
 const teamProfiles = [
   "brenton-okubasu",
@@ -92,12 +94,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const careerPages: MetadataRoute.Sitemap = careerPositions.map((role) => ({
-    url: `${SITE_URL}/careers/${role.slug}`,
-    lastModified: new Date(role.datePosted),
-    changeFrequency: "weekly",
-    priority: 0.7,
-  }));
+  const careerPages: MetadataRoute.Sitemap = getOpenCareerPositions().map(
+    (role) => ({
+      url: `${SITE_URL}/careers/${role.slug}`,
+      lastModified: new Date(role.datePosted),
+      changeFrequency: "weekly",
+      priority: 0.7,
+    })
+  );
 
   return [
     ...mainPages,
